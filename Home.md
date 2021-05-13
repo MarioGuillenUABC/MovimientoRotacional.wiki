@@ -20,4 +20,5 @@ Para desplegar las variables en el juego estas simplemente se imprimieron en un 
 ## Recursos usados:
 
 Fondo: https://dinvstudio.itch.io/dynamic-space-background-lite-free
+
 Planetas: https://helianthus-games.itch.io/pixel-art-planets
