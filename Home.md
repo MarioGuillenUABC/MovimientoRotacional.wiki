@@ -3,6 +3,8 @@
 
 Se tiene que implementar la siguiente función para obtener el angulo en cada momento:
 
+![image](https://user-images.githubusercontent.com/81935360/118068036-84b5d300-b356-11eb-80e6-67fa032d3290.png)
+
 ## Implementación:
 
 Para realizar esto primero se definió una variable llamada "time", esta servirá como un cronometro que cuente el tiempo que ha transcurrido desde que se inicio el programa, para esto se le suma a esta variable, en cada fotograma, el tiempo que transcurrido entre el fotograma pasado y el actual (este es el valor de Time.deltaTime). 
